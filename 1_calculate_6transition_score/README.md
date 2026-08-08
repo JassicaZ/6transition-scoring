@@ -77,7 +77,7 @@ docker run --rm \
     --qc-h5ad /data/example/JIA_QC.h5ad \
     --neighbors-h5ad /data/example/JIA_preprocessed.h5ad \
     --clinical-csv ./data/example/JIA_cli.csv \
-    --output-path /results
+    --output-path /results/JIA
 ```
 ## Input files
 
